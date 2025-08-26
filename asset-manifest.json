@@ -1,0 +1,27 @@
+{
+  "files": {
+    "main.css": "/goit-react-hw-08-phonebook/static/css/main.41bc2e3b.css",
+    "main.js": "/goit-react-hw-08-phonebook/static/js/main.4bd257c7.js",
+    "static/js/477.0fe3fe51.chunk.js": "/goit-react-hw-08-phonebook/static/js/477.0fe3fe51.chunk.js",
+    "static/js/236.26f1cb0e.chunk.js": "/goit-react-hw-08-phonebook/static/js/236.26f1cb0e.chunk.js",
+    "static/js/389.e5ba96ee.chunk.js": "/goit-react-hw-08-phonebook/static/js/389.e5ba96ee.chunk.js",
+    "static/js/895.5a732dec.chunk.js": "/goit-react-hw-08-phonebook/static/js/895.5a732dec.chunk.js",
+    "static/js/550.efc5d1c8.chunk.js": "/goit-react-hw-08-phonebook/static/js/550.efc5d1c8.chunk.js",
+    "static/js/857.a661e4b3.chunk.js": "/goit-react-hw-08-phonebook/static/js/857.a661e4b3.chunk.js",
+    "static/js/155.f5b3b101.chunk.js": "/goit-react-hw-08-phonebook/static/js/155.f5b3b101.chunk.js",
+    "index.html": "/goit-react-hw-08-phonebook/index.html",
+    "main.41bc2e3b.css.map": "/goit-react-hw-08-phonebook/static/css/main.41bc2e3b.css.map",
+    "main.4bd257c7.js.map": "/goit-react-hw-08-phonebook/static/js/main.4bd257c7.js.map",
+    "477.0fe3fe51.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/477.0fe3fe51.chunk.js.map",
+    "236.26f1cb0e.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/236.26f1cb0e.chunk.js.map",
+    "389.e5ba96ee.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/389.e5ba96ee.chunk.js.map",
+    "895.5a732dec.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/895.5a732dec.chunk.js.map",
+    "550.efc5d1c8.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/550.efc5d1c8.chunk.js.map",
+    "857.a661e4b3.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/857.a661e4b3.chunk.js.map",
+    "155.f5b3b101.chunk.js.map": "/goit-react-hw-08-phonebook/static/js/155.f5b3b101.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.41bc2e3b.css",
+    "static/js/main.4bd257c7.js"
+  ]
+}
